@@ -23,4 +23,4 @@ Most of what I write is JavaScript on Node.js with MongoDB. I use Python and Lua
 
 ### Now
 
-Working on the next MADA bots. Outside of that, I'm into game development.
+Working on the next MADA bots.
